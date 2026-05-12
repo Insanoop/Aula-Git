@@ -1,31 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Cadastro</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <main>
-    <header>
-      <h1> Carro e Bicicleta</h1>
-    </header>
-    <div class="item">
-      <h3>Carro: <span>R$ 1999</span></h3>
-      <p>Carro modelo <span>2026</span>, com <span>200km</span> rodados.</p>
-      <div class="btn">
-        <a href="#">Comprar Bicicleta</a>
-      </div>
-    </div>
-    <div class="item">
-      <h3>Bicicleta: <span>R$ 199</span></h3>
-      <p>Bicicleta modelo <span>2026</span>, com <span>200km</span> rodados.</p>
-      <div class="btn">
-        <a href="#">Comprar Bicicleta</a>
-      </div>
-    </div>
-  </main>
-    
+    <main class="container-main">
+        <div class="container">
+            <h1> Cadastro de Usuário</h1>
+            <form action="">
+                <div class="campo">
+                    <label for="nome">Nome: </label>
+                    <input type="text" name="Nome" placeholder="Digite seu nome">
+                </div>
+                <div class="campo">
+                    <label for="numero">Idade: </label>
+                    <input type="number" name="Número" placeholder="Digite sua Idade">
+                </div>
+                <div class="campo">
+                    <label for="email">Email: </label>
+                    <input type="email" name="Email" placeholder="Digite seu Email">
+                </div>
+                <div class="campo">
+                    <label for="senha">Senha: </label>
+                    <input type="password" name="Senha" placeholder="Digite sua Senha">
+                    </div>
+                    <div class="bnt">
+                        <button type="submit">Cadastrar</button>
+                </div>
+            </form>
+        </div>
+    </main>
 </body>
+
 </html>
